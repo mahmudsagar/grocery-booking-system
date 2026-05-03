@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.gitignore
+*.md
+.env
+.env.*
+!.env.example
+!.env.production.example
+coverage
+.vscode
+.idea
+*.log

@@ -1,0 +1,1642 @@
+{
+	"info": {
+		"_postman_id": "b7312b46-651b-40ac-bfcf-331a918693dc",
+		"name": "question pro",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12973161"
+	},
+	"item": [
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Mahmudul Hasan Sagar\",\n    \"email\": \"xyz@gmail.com\",\n    \"password\": \"xyz12345\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/auth/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "register response",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Mahmudul Hasan Sagar\",\n    \"email\": \"xyz@gmail.com\",\n    \"password\": \"xyz12345\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/auth/register",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"auth",
+										"register"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "372"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"174-R4M3DNBHFZN5lbLyeTf0PSJ9Epw\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 05:51:51 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"user\": {\n        \"id\": \"2895b28a-9ac1-4751-b96b-e4d7feaf8463\",\n        \"name\": \"Mahmudul Hasan Sagar\",\n        \"email\": \"xyz@gmail.com\",\n        \"role\": \"USER\"\n    },\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyODk1YjI4YS05YWMxLTQ3NTEtYjk2Yi1lNGQ3ZmVhZjg0NjMiLCJlbWFpbCI6Inh5ekBnbWFpbC5jb20iLCJyb2xlIjoiVVNFUiIsImlhdCI6MTc3Nzc4NzUxMSwiZXhwIjoxNzc4MzkyMzExfQ.sYbQp6P3VYjy9qvJsLeaRVYWiwRqh61Y3_QH9XUJv1o\"\n}"
+						}
+					]
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"shopper@grocery.demo\",\n    \"password\": \"DemoPass123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "login response",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"email\": \"shopper@grocery.demo\",\n    \"password\": \"DemoPass123\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/auth/login",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"auth",
+										"login"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "380"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"17c-Edo7lgn6YAo9v5zSDNmBLmiase0\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 05:56:13 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"user\": {\n        \"id\": \"79008a8c-4657-4c0d-ade4-a2076dabba76\",\n        \"name\": \"Demo Shopper\",\n        \"email\": \"shopper@grocery.demo\",\n        \"role\": \"USER\"\n    },\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI3OTAwOGE4Yy00NjU3LTRjMGQtYWRlNC1hMjA3NmRhYmJhNzYiLCJlbWFpbCI6InNob3BwZXJAZ3JvY2VyeS5kZW1vIiwicm9sZSI6IlVTRVIiLCJpYXQiOjE3Nzc3ODc3NzMsImV4cCI6MTc3ODM5MjU3M30.w03HBJHiUePauAbYrval1undc36hTCuuYCsd26Fg-xU\"\n}"
+						}
+					]
+				},
+				{
+					"name": "admin login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"admin@grocery.demo\",\n    \"password\": \"DemoPass123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/auth/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "admin response",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"email\": \"admin@grocery.demo\",\n    \"password\": \"DemoPass123\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/auth/login",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"auth",
+										"login"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "376"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"178-MUFi1CYSI2J6Db6nz6IbaF1gqTQ\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 05:57:29 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"user\": {\n        \"id\": \"0a395876-8195-4908-8456-935b1d799755\",\n        \"name\": \"Demo Admin\",\n        \"email\": \"admin@grocery.demo\",\n        \"role\": \"ADMIN\"\n    },\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYTM5NTg3Ni04MTk1LTQ5MDgtODQ1Ni05MzViMWQ3OTk3NTUiLCJlbWFpbCI6ImFkbWluQGdyb2NlcnkuZGVtbyIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3Nzc4Nzg0OSwiZXhwIjoxNzc4MzkyNjQ5fQ._Nk655GVSJ8lNPFux4h1vtyGSv-QvwQBtJUBBhbIcdY\"\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "admin Items",
+			"item": [
+				{
+					"name": "add items",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/items",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"items"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/items",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"items"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "489"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"1e9-dC2snKncfzLoLLs5TjOw+d+vjTc\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:18:52 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"1f3d15aa-a151-4721-af64-b643f32c4d6f\",\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": \"4.25\",\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"isAvailable\": true,\n    \"createdAt\": \"2026-05-03T06:18:52.231Z\",\n    \"updatedAt\": \"2026-05-03T06:18:52.231Z\",\n    \"inventory\": {\n        \"id\": \"205408d4-9efe-4187-90a4-78386168148c\",\n        \"itemId\": \"1f3d15aa-a151-4721-af64-b643f32c4d6f\",\n        \"quantity\": 50,\n        \"reservedQty\": 0,\n        \"lowStockThreshold\": 5,\n        \"updatedAt\": \"2026-05-03T06:18:52.235Z\"\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "get items",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/items",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"items"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Get ITems",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/items/",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"items",
+										""
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "1985"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"7c1-+JspedCsEQmBAUYAq/wlO0U3tTo\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:01:58 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"data\": [\n        {\n            \"id\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n            \"name\": \"Free-range Eggs (12)\",\n            \"description\": \"Large brown eggs\",\n            \"price\": \"4.25\",\n            \"imageUrl\": null,\n            \"isAvailable\": true,\n            \"createdAt\": \"2026-05-02T18:30:51.641Z\",\n            \"updatedAt\": \"2026-05-02T18:30:51.641Z\",\n            \"inventory\": {\n                \"id\": \"f96f1923-321f-4d3b-8fd6-94bb906ce2a9\",\n                \"itemId\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n                \"quantity\": 30,\n                \"reservedQty\": 0,\n                \"lowStockThreshold\": 10,\n                \"updatedAt\": \"2026-05-02T18:30:51.644Z\"\n            }\n        },\n        {\n            \"id\": \"78e95ec9-2995-488d-b9a2-20577fb2569e\",\n            \"name\": \"Sourdough Loaf\",\n            \"description\": \"Bakery sourdough bread\",\n            \"price\": \"5.5\",\n            \"imageUrl\": \"https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400\",\n            \"isAvailable\": true,\n            \"createdAt\": \"2026-05-02T18:30:51.632Z\",\n            \"updatedAt\": \"2026-05-02T18:30:51.632Z\",\n            \"inventory\": {\n                \"id\": \"56b31fb7-0d84-4b77-965c-281b7339f807\",\n                \"itemId\": \"78e95ec9-2995-488d-b9a2-20577fb2569e\",\n                \"quantity\": 8,\n                \"reservedQty\": 0,\n                \"lowStockThreshold\": 12,\n                \"updatedAt\": \"2026-05-02T18:30:51.634Z\"\n            }\n        },\n        {\n            \"id\": \"5bac3876-0e81-45b1-b8fc-bf3c7a5b0bae\",\n            \"name\": \"Whole Milk 1L\",\n            \"description\": \"Fresh dairy milk\",\n            \"price\": \"3.99\",\n            \"imageUrl\": \"https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400\",\n            \"isAvailable\": true,\n            \"createdAt\": \"2026-05-02T18:30:51.623Z\",\n            \"updatedAt\": \"2026-05-02T18:30:51.623Z\",\n            \"inventory\": {\n                \"id\": \"845ed3c5-4695-4e43-bb0f-18f78e5033cb\",\n                \"itemId\": \"5bac3876-0e81-45b1-b8fc-bf3c7a5b0bae\",\n                \"quantity\": 45,\n                \"reservedQty\": 0,\n                \"lowStockThreshold\": 10,\n                \"updatedAt\": \"2026-05-02T18:30:51.625Z\"\n            }\n        },\n        {\n            \"id\": \"1d2b1eb5-163c-47d6-be86-fc35f2ee3f4a\",\n            \"name\": \"Organic Bananas\",\n            \"description\": \"Bunch of ripe bananas\",\n            \"price\": \"2.49\",\n            \"imageUrl\": \"https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400\",\n            \"isAvailable\": true,\n            \"createdAt\": \"2026-05-02T18:30:51.611Z\",\n            \"updatedAt\": \"2026-05-02T18:30:51.611Z\",\n            \"inventory\": {\n                \"id\": \"3185ba52-0890-437a-aa1f-fe72145bbef7\",\n                \"itemId\": \"1d2b1eb5-163c-47d6-be86-fc35f2ee3f4a\",\n                \"quantity\": 120,\n                \"reservedQty\": 0,\n                \"lowStockThreshold\": 15,\n                \"updatedAt\": \"2026-05-02T18:30:51.614Z\"\n            }\n        }\n    ],\n    \"meta\": {\n        \"total\": 4,\n        \"page\": 1,\n        \"limit\": 20,\n        \"totalPages\": 1\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "Get Single Item",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/items/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"items",
+								"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/items/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"items",
+										"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "434"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"1b2-TOBWkqI0KeucJRF+nNXjb3VCMek\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:06:21 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n    \"name\": \"Free-range Eggs (12)\",\n    \"description\": \"Large brown eggs\",\n    \"price\": \"4.25\",\n    \"imageUrl\": null,\n    \"isAvailable\": true,\n    \"createdAt\": \"2026-05-02T18:30:51.641Z\",\n    \"updatedAt\": \"2026-05-02T18:30:51.641Z\",\n    \"inventory\": {\n        \"id\": \"f96f1923-321f-4d3b-8fd6-94bb906ce2a9\",\n        \"itemId\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n        \"quantity\": 30,\n        \"reservedQty\": 0,\n        \"lowStockThreshold\": 10,\n        \"updatedAt\": \"2026-05-02T18:30:51.644Z\"\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "update Items",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Free-range Eggs (13)\",\n    \"isAvailable\": false,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/items/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"items",
+								"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Free-range Eggs (13)\",\n    \"isAvailable\": false\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/items/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"items",
+										"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "237"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"ed-SX/0n0h7sG9+p/Y2f08sdqNFE+A\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:08:03 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n    \"name\": \"Free-range Eggs (13)\",\n    \"description\": \"Large brown eggs\",\n    \"price\": \"4.25\",\n    \"imageUrl\": null,\n    \"isAvailable\": false,\n    \"createdAt\": \"2026-05-02T18:30:51.641Z\",\n    \"updatedAt\": \"2026-05-03T06:08:03.623Z\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Delete item",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/items/1f3d15aa-a151-4721-af64-b643f32c4d6f",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"items",
+								"1f3d15aa-a151-4721-af64-b643f32c4d6f"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "DELETE",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/items/1f3d15aa-a151-4721-af64-b643f32c4d6f",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"items",
+										"1f3d15aa-a151-4721-af64-b643f32c4d6f"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "41"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"29-e/Fg7AHb2E1mJafkNNezYfTEGHk\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:20:32 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"message\": \"Item removed from catalogue\"\n}"
+						}
+					]
+				}
+			],
+			"auth": {
+				"type": "bearer",
+				"bearer": [
+					{
+						"key": "token",
+						"value": "{{ADMIN_AUTH_TOKEN}}",
+						"type": "string"
+					}
+				]
+			},
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "inventory",
+			"item": [
+				{
+					"name": "list inventory",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/inventory",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"inventory"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/inventory",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"inventory"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "1413"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"585-8x4LgJupT8RTbucqW1kHV+khzWo\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:24:31 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"data\": [\n        {\n            \"id\": \"56b31fb7-0d84-4b77-965c-281b7339f807\",\n            \"itemId\": \"78e95ec9-2995-488d-b9a2-20577fb2569e\",\n            \"quantity\": 8,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 12,\n            \"updatedAt\": \"2026-05-02T18:30:51.634Z\",\n            \"item\": {\n                \"name\": \"Sourdough Loaf\",\n                \"price\": \"5.5\"\n            }\n        },\n        {\n            \"id\": \"f96f1923-321f-4d3b-8fd6-94bb906ce2a9\",\n            \"itemId\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n            \"quantity\": 30,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 10,\n            \"updatedAt\": \"2026-05-02T18:30:51.644Z\",\n            \"item\": {\n                \"name\": \"Free-range Eggs (13)\",\n                \"price\": \"4.25\"\n            }\n        },\n        {\n            \"id\": \"845ed3c5-4695-4e43-bb0f-18f78e5033cb\",\n            \"itemId\": \"5bac3876-0e81-45b1-b8fc-bf3c7a5b0bae\",\n            \"quantity\": 45,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 10,\n            \"updatedAt\": \"2026-05-02T18:30:51.625Z\",\n            \"item\": {\n                \"name\": \"Whole Milk 1L\",\n                \"price\": \"3.99\"\n            }\n        },\n        {\n            \"id\": \"205408d4-9efe-4187-90a4-78386168148c\",\n            \"itemId\": \"1f3d15aa-a151-4721-af64-b643f32c4d6f\",\n            \"quantity\": 50,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 5,\n            \"updatedAt\": \"2026-05-03T06:18:52.235Z\",\n            \"item\": {\n                \"name\": \"Paragon Eggs\",\n                \"price\": \"4.25\"\n            }\n        },\n        {\n            \"id\": \"c9dbac19-b1e2-4360-ae1b-fbdf5de87beb\",\n            \"itemId\": \"eeb3c94e-18bf-450f-b5fb-0bf5ed9d0e61\",\n            \"quantity\": 50,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 5,\n            \"updatedAt\": \"2026-05-03T06:22:15.952Z\",\n            \"item\": {\n                \"name\": \"Paragon Eggs\",\n                \"price\": \"4.25\"\n            }\n        },\n        {\n            \"id\": \"3185ba52-0890-437a-aa1f-fe72145bbef7\",\n            \"itemId\": \"1d2b1eb5-163c-47d6-be86-fc35f2ee3f4a\",\n            \"quantity\": 120,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 15,\n            \"updatedAt\": \"2026-05-02T18:30:51.614Z\",\n            \"item\": {\n                \"name\": \"Organic Bananas\",\n                \"price\": \"2.49\"\n            }\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "list low stocks",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/inventory/low-stock",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"inventory",
+								"low-stock"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/inventory/low-stock",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"inventory",
+										"low-stock"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "228"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"e4-+QdpWSLfICtQCSISSpSlwA4i6LI\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:26:48 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"data\": [\n        {\n            \"id\": \"56b31fb7-0d84-4b77-965c-281b7339f807\",\n            \"itemId\": \"78e95ec9-2995-488d-b9a2-20577fb2569e\",\n            \"quantity\": 8,\n            \"reservedQty\": 0,\n            \"lowStockThreshold\": 12,\n            \"updatedAt\": \"2026-05-02T18:30:51.634Z\",\n            \"item\": {\n                \"name\": \"Sourdough Loaf\"\n            }\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "inventory by grocery item id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/inventory/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"inventory",
+								"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/inventory/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"inventory",
+										"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "239"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"ef-tyG5KFlLn3FzAb1zVHPK2d5Ps0Y\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:31:07 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"f96f1923-321f-4d3b-8fd6-94bb906ce2a9\",\n    \"itemId\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n    \"quantity\": 30,\n    \"reservedQty\": 0,\n    \"lowStockThreshold\": 10,\n    \"updatedAt\": \"2026-05-02T18:30:51.644Z\",\n    \"item\": {\n        \"name\": \"Free-range Eggs (13)\",\n        \"price\": \"4.25\"\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "updated a inventory item",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"quantity\": 5\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/admin/inventory/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"admin",
+								"inventory",
+								"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"quantity\": 5\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/admin/inventory/861b2d57-36bd-4a7d-b5c8-532eff2541c3",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"admin",
+										"inventory",
+										"861b2d57-36bd-4a7d-b5c8-532eff2541c3"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "223"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"df-ZgBLFyP2qG7wKhFOoOJlt6ErvT8\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:33:13 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"f96f1923-321f-4d3b-8fd6-94bb906ce2a9\",\n    \"itemId\": \"861b2d57-36bd-4a7d-b5c8-532eff2541c3\",\n    \"quantity\": 5,\n    \"reservedQty\": 0,\n    \"lowStockThreshold\": 10,\n    \"updatedAt\": \"2026-05-03T06:33:13.007Z\",\n    \"item\": {\n        \"name\": \"Free-range Eggs (13)\"\n    }\n}"
+						}
+					]
+				}
+			],
+			"auth": {
+				"type": "bearer",
+				"bearer": [
+					{
+						"key": "token",
+						"value": "{{ADMIN_AUTH_TOKEN}}",
+						"type": "string"
+					}
+				]
+			},
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Catalogue (public)",
+			"item": [
+				{
+					"name": "get Items",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/items",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"items"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"name\": \"Paragon Eggs\",\n    \"description\": \"Large brown eggs\",\n    \"price\": 4.25,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1691480158362-d958b907dc35?w=400\",\n    \"quantity\": 50,\n    \"lowStockThreshold\": 5\n}"
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/items",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"items"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "719"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"2cf-SO9iEk5iWg8PPV8cBxPHAHQYo2k\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:37:37 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"data\": [\n        {\n            \"id\": \"78e95ec9-2995-488d-b9a2-20577fb2569e\",\n            \"name\": \"Sourdough Loaf\",\n            \"description\": \"Bakery sourdough bread\",\n            \"price\": 5.5,\n            \"imageUrl\": \"https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400\",\n            \"availableStock\": 8\n        },\n        {\n            \"id\": \"5bac3876-0e81-45b1-b8fc-bf3c7a5b0bae\",\n            \"name\": \"Whole Milk 1L\",\n            \"description\": \"Fresh dairy milk\",\n            \"price\": 3.99,\n            \"imageUrl\": \"https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400\",\n            \"availableStock\": 45\n        },\n        {\n            \"id\": \"1d2b1eb5-163c-47d6-be86-fc35f2ee3f4a\",\n            \"name\": \"Organic Bananas\",\n            \"description\": \"Bunch of ripe bananas\",\n            \"price\": 2.49,\n            \"imageUrl\": \"https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400\",\n            \"availableStock\": 120\n        }\n    ],\n    \"meta\": {\n        \"total\": 3,\n        \"page\": 1,\n        \"limit\": 20,\n        \"totalPages\": 1\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "get single item",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/items/78e95ec9-2995-488d-b9a2-20577fb2569e",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"items",
+								"78e95ec9-2995-488d-b9a2-20577fb2569e"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/items/78e95ec9-2995-488d-b9a2-20577fb2569e",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"items",
+										"78e95ec9-2995-488d-b9a2-20577fb2569e"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "219"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"db-RpKQHQIenZBcZF9li5IQlyzUlTg\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:38:44 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"78e95ec9-2995-488d-b9a2-20577fb2569e\",\n    \"name\": \"Sourdough Loaf\",\n    \"description\": \"Bakery sourdough bread\",\n    \"price\": 5.5,\n    \"imageUrl\": \"https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400\",\n    \"availableStock\": 8\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Order (User)",
+			"item": [
+				{
+					"name": "Create order",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"items\": [\n    {\"itemId\": \"1d2b1eb5-163c-47d6-be86-fc35f2ee3f4a\", \"quantity\": 2 },\n    {\"itemId\": \"5bac3876-0e81-45b1-b8fc-bf3c7a5b0bae\", \"quantity\": 5}\n  ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"orders"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"items\": [\n    {\"itemId\": \"1d2b1eb5-163c-47d6-be86-fc35f2ee3f4a\", \"quantity\": 2 },\n    {\"itemId\": \"5bac3876-0e81-45b1-b8fc-bf3c7a5b0bae\", \"quantity\": 5}\n  ]\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/orders",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"orders"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "257"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"101-3t/Rx2wEI02VXmyN0sQIqAG8oR0\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 06:52:58 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"order\": {\n        \"id\": \"3a81a81a-9055-41bb-abd7-b58f8e4a5cdd\",\n        \"status\": \"CONFIRMED\",\n        \"totalAmount\": 24.93,\n        \"createdAt\": \"2026-05-03T06:52:58.652Z\",\n        \"items\": [\n            {\n                \"name\": \"Organic Bananas\",\n                \"quantity\": 2,\n                \"unitPrice\": 2.49\n            },\n            {\n                \"name\": \"Whole Milk 1L\",\n                \"quantity\": 5,\n                \"unitPrice\": 3.99\n            }\n        ]\n    }\n}"
+						}
+					]
+				},
+				{
+					"name": "get orders",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/v1/orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"v1",
+								"orders"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "http://localhost:3000/api/v1/orders",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "3000",
+									"path": [
+										"api",
+										"v1",
+										"orders"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "312"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"138-p9r4cH5SIcfOyQ8a14No5YExF58\""
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 03 May 2026 07:04:29 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"data\": [\n        {\n            \"id\": \"3a81a81a-9055-41bb-abd7-b58f8e4a5cdd\",\n            \"status\": \"CONFIRMED\",\n            \"totalAmount\": 24.93,\n            \"createdAt\": \"2026-05-03T06:52:58.652Z\",\n            \"items\": [\n                {\n                    \"name\": \"Organic Bananas\",\n                    \"quantity\": 2,\n                    \"unitPrice\": 2.49\n                },\n                {\n                    \"name\": \"Whole Milk 1L\",\n                    \"quantity\": 5,\n                    \"unitPrice\": 3.99\n                }\n            ]\n        }\n    ],\n    \"meta\": {\n        \"total\": 1,\n        \"page\": 1,\n        \"limit\": 20,\n        \"totalPages\": 1\n    }\n}"
+						}
+					]
+				}
+			],
+			"auth": {
+				"type": "bearer",
+				"bearer": [
+					{
+						"key": "token",
+						"value": "{{USER_AUTH_TOKEN}}",
+						"type": "string"
+					}
+				]
+			},
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {},
+						"exec": [
+							""
+						]
+					}
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "ADMIN_AUTH_TOKEN",
+			"value": "",
+			"type": "default"
+		},
+		{
+			"key": "USER_AUTH_TOKEN",
+			"value": "",
+			"type": "default"
+		}
+	]
+}

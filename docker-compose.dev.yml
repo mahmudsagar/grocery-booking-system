@@ -1,0 +1,51 @@
+# Self-contained dev stack: only Docker is required on the host (no local Postgres, no .env required).
+# Postgres runs in the `db` service; the API talks to hostname "db" on the Compose network.
+#
+# Optional: create .env on the host with overrides — dotenv will not replace vars already set by Docker.
+#
+# Usage:
+#   docker compose -f docker-compose.dev.yml up --build
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: grocery_db
+    ports:
+      # Host port 5433 avoids conflict with a local Postgres on 5432; DB is still 5432 inside the network.
+      - "5440:5432"
+    volumes:
+      - pgdata_dev:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d grocery_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    command: sh -c "npx prisma migrate deploy && npm run db:seed && npm run dev"
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: development
+      PORT: 3000
+      DATABASE_URL: postgresql://postgres:devpassword@db:5432/grocery_db
+      JWT_EXPIRES_IN: 7d
+      # Dev-only; replace via docker-compose.override.yml or `-e` for real secrets.
+      JWT_SECRET: docker_dev_only_do_not_use_in_production_min_32_chars_ok
+    volumes:
+      - .:/app
+      - api_dev_node_modules:/app/node_modules
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata_dev:
+  api_dev_node_modules:

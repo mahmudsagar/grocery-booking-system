@@ -1,0 +1,24 @@
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.app = void 0;
+const express_1 = __importDefault(require("express"));
+const auth_routes_1 = require("./modules/auth/auth.routes");
+const items_routes_1 = require("./modules/items/items.routes");
+const inventory_routes_1 = require("./modules/inventory/inventory.routes");
+const user_items_routes_1 = require("./modules/items/user-items.routes");
+const admin_orders_routes_1 = require("./modules/orders/admin-orders.routes");
+const orders_routes_1 = require("./modules/orders/orders.routes");
+const errorHandler_1 = require("./middleware/errorHandler");
+const app = (0, express_1.default)();
+exports.app = app;
+app.use(express_1.default.json());
+app.use('/api/v1/auth', auth_routes_1.authRouter);
+app.use('/api/v1/admin/items', items_routes_1.adminItemsRouter);
+app.use('/api/v1/admin/inventory', inventory_routes_1.inventoryRouter);
+app.use('/api/v1/admin/orders', admin_orders_routes_1.adminOrdersRouter);
+app.use('/api/v1/items', user_items_routes_1.userItemsRouter);
+app.use('/api/v1/orders', orders_routes_1.ordersRouter);
+app.use(errorHandler_1.errorHandler);
